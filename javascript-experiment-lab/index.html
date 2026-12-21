@@ -1,1 +1,95 @@
 
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Record Explorer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+<h1>Student Record Explorer</h1>
+<p>JavaScript Experiment Lab</p>
+</header>
+ 
+    <div class="container">
+ 
+        <div class="summary">
+<div class="box">
+<h3>Total Students</h3>
+<p id="total">0</p>
+</div>
+ 
+            <div class="box">
+<h3>Average Mark</h3>
+<p id="average">0</p>
+</div>
+ 
+            <div class="box">
+<h3>Highest Mark</h3>
+<p id="highest">0</p>
+</div>
+</div>
+ 
+        <div class="form-section">
+<h2>Add Student</h2>
+ 
+            <form id="studentForm">
+<input type="text" id="name" placeholder="Student Name" required>
+ 
+                <input type="text" id="subject" placeholder="Subject" required>
+ 
+                <input type="number" id="mark" placeholder="Mark" min="0" max="100" step="1" required>
+ 
+                <button type="submit">Add Student</button>
+</form>
+</div>
+ 
+        <div class="records">
+<div class="record-heading">
+<h2>Student Records</h2>
+<input type="text" id="search" placeholder="Search student">
+</div>
+ 
+            <div class="table-container">
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Subject</th>
+<th>Mark</th>
+<th>Grade</th>
+<th>Action</th>
+</tr>
+</thead>
+ 
+                    <tbody id="studentList"></tbody>
+</table>
+</div>
+ 
+            <p id="emptyMessage" hidden>No records found.</p>
+ 
+            <div class="buttons">
+<button id="exportBtn">Export JSON</button>
+ 
+                <button id="importBtn">Import JSON</button>
+ 
+                <input type="file" id="fileInput" accept=".json" hidden>
+ 
+                <button id="resetBtn">Reset Data</button>
+</div>
+ 
+            <p id="message"></p>
+</div>
+ 
+    </div>
+ 
+    <footer>
+<p>Student Record Explorer - JavaScript Practical Project</p>
+</footer>
+ 
+    <script src="script.js"></script>
+</body>
+</html>
+
+ 
